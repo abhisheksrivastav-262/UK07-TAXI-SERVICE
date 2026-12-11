@@ -3,7 +3,7 @@ import PricingSection from "../components/PricingSection";
 
 export const metadata = {
   title: "Our Fleet | UK07 Taxi Service",
-  description: "Explore Toyota Innova Crysta, Toyota Fortuner, Maruti Suzuki Ertiga Tour M, Swift Dzire and Luxury Tempo Traveller for Dehradun tours.",
+  description: "Explore Innova Crysta, Fortuner, Scorpio-N, Scorpio Classic, Ertiga Tour M, Swift Dzire and Tempo Traveller for Dehradun tours.",
 };
 
 const vehicles = [
@@ -46,6 +46,26 @@ const vehicles = [
     lug: "Spacious Luggage",
     feats: ["Spacious SUV Cabin", "Air Conditioning", "Comfortable Long-Distance Ride", "Suitable for Hill Routes"],
     for: "Premium outstation trips and comfortable hill journeys",
+  },
+  {
+    name: "Mahindra Scorpio-N",
+    category: "Premium 7-Seater SUV",
+    tag: "WEDDING & OUTSTATION SUV",
+    img: "/cars/scorpio-n.png",
+    cap: "Up to 7 Passengers",
+    lug: "Spacious Luggage",
+    feats: ["Spacious SUV Cabin", "Air Conditioning", "Comfortable Group Travel", "Suitable for Hill Routes"],
+    for: "Wedding guest transfers, family tours and outstation journeys",
+  },
+  {
+    name: "Mahindra Scorpio Classic",
+    category: "Premium 7-Seater SUV",
+    tag: "WEDDING & OUTSTATION SUV",
+    img: "/cars/scorpio-classic.png",
+    cap: "Up to 7 Passengers",
+    lug: "Spacious Luggage",
+    feats: ["Spacious SUV Cabin", "Air Conditioning", "Comfortable Group Travel", "Suitable for Hill Routes"],
+    for: "Wedding guest transfers, family tours and outstation journeys",
   },
   {
     name: "Swift Dzire",
@@ -91,7 +111,7 @@ export default function Fleet() {
             <a href="tel:+919758156365" className="text-xs sm:text-sm font-bold text-black underline">Need guidance? Call +91 97581 56365</a>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 sm:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
             {vehicles.map((v) => (
               <div key={v.name} className="bg-white rounded-[20px] sm:rounded-[24px] overflow-hidden border border-zinc-100 shadow-sm hover:shadow-premium transition flex flex-col justify-between">
                 <div>

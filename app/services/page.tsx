@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Uttarakhand Cab & Sightseeing Services | UK07 Taxi Service",
-  description: "Cab rental, sightseeing, airport transfers and Uttarakhand tours from Dehradun. Call +91 97581 56365.",
+  title: "Cab, Wedding & Sightseeing Services | UK07 Taxi Service",
+  description: "Cab rental, wedding transport, sightseeing, airport transfers and Uttarakhand tours from Dehradun. Call +91 97581 56365.",
 };
 
 const services = [
@@ -46,6 +46,14 @@ const services = [
     benefits: ["Pushback Seats", "Huge Luggage Space", "Full Group Together"],
     use: "School/college tours, corporate retreats, big families",
   },
+  {
+    category: "WEDDING TRAVEL",
+    title: "Wedding Cab & Guest Transfer Service",
+    desc: "Arrange wedding day travel for family and guests with comfortable SUVs and group vehicles. Share your dates, pickup points and guest count for a custom plan.",
+    img: "/cars/scorpio-n.png",
+    benefits: ["Wedding Day Pickups", "Guest Transfers", "SUV & Group Vehicle Options"],
+    use: "Wedding parties, family and guest transportation",
+  },
 ];
 
 export default function Services() {
@@ -60,7 +68,7 @@ export default function Services() {
             UK07 TAXI SERVICE (UK07 TAXI SERVICE)
           </div>
           <h1 className="font-display text-3xl sm:text-5xl font-black text-white leading-tight">
-            Cab &amp; Sightseeing Services <br />
+            Cab, Wedding &amp; Sightseeing Services <br />
             <span className="text-[#F5B800]">in Uttarakhand from Dehradun</span>
           </h1>
           <p className="text-white/80 mt-3 text-xs sm:text-sm max-w-xl">

@@ -36,6 +36,20 @@ const VEHICLES = {
     ideal: "Premium outstation trips and comfortable hill journeys",
     image: "/cars/toyota-fortuner.png",
   },
+  ScorpioN: {
+    name: "Mahindra Scorpio-N",
+    category: "SUV • 7 Seater",
+    sub: "Up to 7 Passengers • AC • Spacious SUV",
+    ideal: "Family tours, wedding guest transfers and outstation journeys",
+    image: "/cars/scorpio-n.png",
+  },
+  ScorpioClassic: {
+    name: "Mahindra Scorpio Classic",
+    category: "SUV • 7 Seater",
+    sub: "Up to 7 Passengers • AC • Spacious SUV",
+    ideal: "Family tours, wedding guest transfers and outstation journeys",
+    image: "/cars/scorpio-classic.png",
+  },
   Sedan: {
     name: "Swift Dzire",
     category: "Sedan • 4 Seater",
@@ -215,6 +229,7 @@ export default function BookingForm({ variant = "hero", title }: Props) {
             <option>Dehradun Sightseeing (Robber’s Cave &amp; Loop)</option>
             <option>Mussoorie Scenic Tour</option>
             <option>Uttarakhand Jungle Safari (Rajaji National Park / Jim Corbett National Park)</option>
+            <option>Wedding Cab &amp; Guest Transfer Service</option>
             <option>Jolly Grant Airport (DED) Transfer</option>
             <option>Dehradun Railway Station Transfer</option>
             <option>Uttarakhand Outstation / Round Trip</option>

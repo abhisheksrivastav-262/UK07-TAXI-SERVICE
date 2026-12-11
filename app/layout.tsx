@@ -43,6 +43,7 @@ export const metadata: Metadata = {
     "Delhi to Mussoorie Taxi",
     "Chandigarh to Dehradun Taxi",
     "Dehradun to Chandigarh Taxi",
+    "Wedding Cab Service Dehradun",
     "Mussoorie Taxi Booking",
     "Rishikesh Taxi Service",
     "Haridwar Taxi Service",
@@ -56,7 +57,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "UK07 Taxi Service - Uttarakhand Tours & Taxi",
-    description: "Explore Uttarakhand with UK07 Taxi Service. Dehradun based cab service, sightseeing tours and easy booking by call or WhatsApp.",
+    description: "Explore Uttarakhand with UK07 Taxi Service. Dehradun based cab, wedding transport, sightseeing tours and easy booking by call or WhatsApp.",
     type: "website",
   },
 };
@@ -89,7 +90,7 @@ export default function RootLayout({
                 addressCountry: "IN",
               },
               areaServed: ["Dehradun", "Delhi", "Haridwar", "Rishikesh", "Mussoorie", "Chandigarh"],
-              serviceType: ["Dehradun to Delhi Taxi", "Delhi to Dehradun Taxi", "Haridwar to Delhi Taxi", "Delhi to Haridwar Taxi", "Rishikesh to Delhi Taxi", "Delhi to Rishikesh Taxi", "Mussoorie to Delhi Taxi", "Delhi to Mussoorie Taxi", "Chandigarh to Dehradun Taxi", "Dehradun to Chandigarh Taxi"],
+              serviceType: ["Dehradun to Delhi Taxi", "Delhi to Dehradun Taxi", "Haridwar to Delhi Taxi", "Delhi to Haridwar Taxi", "Rishikesh to Delhi Taxi", "Delhi to Rishikesh Taxi", "Mussoorie to Delhi Taxi", "Delhi to Mussoorie Taxi", "Chandigarh to Dehradun Taxi", "Dehradun to Chandigarh Taxi", "Wedding Cab and Guest Transfer Service"],
             }),
           }}
         />

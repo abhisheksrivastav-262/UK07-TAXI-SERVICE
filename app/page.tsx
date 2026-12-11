@@ -14,7 +14,7 @@ export default function Home() {
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 text-black">
           {[
             ["Cab & Tour Booking", "One-stop trip planning"],
-            ["Tour Vehicles", "Innova Crysta, Fortuner, Ertiga Tour M, Dzire & Tempo Traveller"],
+            ["Tour Vehicles", "Innova Crysta, Fortuner, Scorpio, Ertiga Tour M, Dzire & Traveller"],
             ["Uttarakhand Sightseeing", "Dehradun, Mussoorie, Rishikesh & more"],
             ["Call or WhatsApp", "+91 97581 56365"],
           ].map(([t, d]) => (
@@ -112,7 +112,7 @@ export default function Home() {
                 WHAT WE OFFER
               </div>
               <h2 className="font-display text-2xl sm:text-4xl font-bold text-zinc-900">
-                Cab &amp; Uttarakhand Tour Services
+                Cab, Wedding &amp; Uttarakhand Tour Services
               </h2>
               <p className="text-xs sm:text-sm text-zinc-500 mt-1">
                 Explore Dehradun, Mussoorie, Rishikesh, Haridwar, Nainital, Jim Corbett and Auli
@@ -157,6 +157,12 @@ export default function Home() {
                 d: "Custom cab and sightseeing itineraries for families, couples and groups.",
                 tag: "CUSTOM TOURS",
                 img: "/cars/ertiga.jpg",
+              },
+              {
+                t: "Wedding Cab & Guest Transfers",
+                d: "Plan wedding day pickups and guest transportation with comfortable SUVs and group vehicles.",
+                tag: "WEDDING TRAVEL",
+                img: "/cars/scorpio-n.png",
               },
             ].map((s) => (
               <div
@@ -223,7 +229,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 sm:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
             {[
               {
                 n: "Toyota Innova Crysta",
@@ -264,6 +270,26 @@ export default function Home() {
                 status: "Available on Enquiry",
                 img: "/cars/toyota-fortuner.png",
                 badge: "PREMIUM SUV",
+              },
+              {
+                n: "Mahindra Scorpio-N",
+                cat: "Premium 7-Seater SUV",
+                f: "Wedding Guest Transfers • Family Travel • Outstation",
+                p: "Up to 7",
+                l: "Spacious Luggage",
+                status: "Available on Enquiry",
+                img: "/cars/scorpio-n.png",
+                badge: "WEDDING & OUTSTATION",
+              },
+              {
+                n: "Mahindra Scorpio Classic",
+                cat: "Premium 7-Seater SUV",
+                f: "Wedding Guest Transfers • Family Travel • Outstation",
+                p: "Up to 7",
+                l: "Spacious Luggage",
+                status: "Available on Enquiry",
+                img: "/cars/scorpio-classic.png",
+                badge: "WEDDING & OUTSTATION",
               },
               {
                 n: "Swift Dzire",

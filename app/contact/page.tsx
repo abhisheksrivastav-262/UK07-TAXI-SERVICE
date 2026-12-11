@@ -114,6 +114,7 @@ export default function Contact() {
                         <option>Travel &amp; Cab Rental</option>
                         <option>Uttarakhand Sightseeing Tour</option>
                         <option>Airport / Railway Station Transfer</option>
+                        <option>Wedding Cab &amp; Guest Transfer Service</option>
                       </select>
                     </div>
                     <div>

@@ -71,6 +71,30 @@ const fleet = [
     popular: false,
   },
   {
+    name: "Mahindra Scorpio-N",
+    model: "Premium 7-Seater SUV",
+    tag: "WEDDING & OUTSTATION SUV",
+    icon: "◆",
+    img: "/cars/scorpio-n.png",
+    capacity: "Up to 7 Passengers",
+    luggage: "Spacious Luggage",
+    bestFor: "Wedding guest transfers, family tours and outstation journeys",
+    features: ["Spacious SUV Cabin", "Air Conditioning", "Comfortable Group Travel", "Suitable for Hill Routes"],
+    popular: false,
+  },
+  {
+    name: "Mahindra Scorpio Classic",
+    model: "Premium 7-Seater SUV",
+    tag: "WEDDING & OUTSTATION SUV",
+    icon: "◆",
+    img: "/cars/scorpio-classic.png",
+    capacity: "Up to 7 Passengers",
+    luggage: "Spacious Luggage",
+    bestFor: "Wedding guest transfers, family tours and outstation journeys",
+    features: ["Spacious SUV Cabin", "Air Conditioning", "Comfortable Group Travel", "Suitable for Hill Routes"],
+    popular: false,
+  },
+  {
     name: "Swift Dzire",
     model: "Executive AC Sedan",
     tag: "AIRPORT & CITY TRANSFERS",
@@ -109,7 +133,7 @@ export default function PricingSection({ compact = false }: { compact?: boolean 
         )}
 
         {/* Fleet Cards (No car rates) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 sm:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
           {fleet.map((p) => {
             return (
               <div

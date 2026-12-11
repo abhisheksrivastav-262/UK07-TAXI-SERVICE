@@ -7,6 +7,8 @@ const slides = [
   { url: "/cars/traveller.jpg", title: "Luxury Tempo Traveller for Group Tours" },
   { url: "/cars/ertiga-tour-m.png", title: "Maruti Suzuki Ertiga Tour M for Family Travel" },
   { url: "/cars/toyota-fortuner.png", title: "Toyota Fortuner for Premium Outstation Trips" },
+  { url: "/cars/scorpio-n.png", title: "Mahindra Scorpio-N for Wedding and Outstation Travel" },
+  { url: "/cars/scorpio-classic.png", title: "Mahindra Scorpio Classic for Wedding and Outstation Travel" },
   { url: "/cars/dzire.jpg", title: "Comfortable Sedan for Hills & Airport" },
 ];
 
