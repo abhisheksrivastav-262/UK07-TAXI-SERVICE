@@ -154,7 +154,7 @@ export default function PricingSection({ compact = false }: { compact?: boolean 
                     <img
                       src={p.img}
                       alt={p.name}
-                      className="h-48 sm:h-52 w-full object-cover hover:scale-105 transition duration-500"
+                      className="h-48 sm:h-52 w-full bg-zinc-100 object-contain p-2"
                     />
                     {!p.popular && (
                       <span className="absolute top-2.5 right-2.5 bg-black/85 text-[#F5B800] text-[9.5px] font-extrabold px-2.5 py-1 rounded-full uppercase">

@@ -39,7 +39,7 @@ export default function Home() {
             <img
               src="/cars/traveller.jpg"
               alt="UK07 Taxi Service Tour"
-              className="rounded-[20px] sm:rounded-[24px] object-cover w-full h-[320px] sm:h-[430px] shadow-premium"
+              className="rounded-[20px] sm:rounded-[24px] bg-zinc-100 object-contain w-full h-[320px] sm:h-[430px] p-2 shadow-premium"
             />
             <div className="absolute -bottom-6 -right-2 sm:right-6 bg-black text-white rounded-2xl p-5 sm:p-6 shadow-premium max-w-[270px] border border-zinc-800">
               <div className="text-[#F5B800] font-black text-2xl sm:text-3xl">24/7 HELPDESK</div>
@@ -175,7 +175,7 @@ export default function Home() {
                     <img
                       src={s.img}
                       alt={s.t}
-                      className="h-44 w-full object-cover group-hover:scale-105 transition duration-500"
+                      className="h-44 w-full bg-zinc-100 object-contain p-2"
                     />
                     <span className="absolute top-3 left-3 bg-black/80 backdrop-blur text-[#F5B800] text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
                       {s.tag}
@@ -309,7 +309,7 @@ export default function Home() {
                 <div>
                   <div className="relative">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={c.img} alt={c.n} className="h-44 sm:h-48 w-full object-cover" />
+                    <img src={c.img} alt={c.n} className="h-44 sm:h-48 w-full bg-zinc-100 object-contain p-2" />
                     <span className="absolute top-2.5 right-2.5 bg-black/85 text-[#F5B800] text-[9.5px] font-extrabold px-2.5 py-1 rounded-full uppercase">
                       {c.badge}
                     </span>

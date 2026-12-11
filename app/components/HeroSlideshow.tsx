@@ -29,7 +29,7 @@ export default function HeroSlideshow() {
           className={`absolute inset-0 transition-opacity duration-[1200ms] ${i === idx ? "opacity-100" : "opacity-0"}`}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={s.url} alt={s.title} className="w-full h-full object-cover" />
+          <img src={s.url} alt={s.title} className="w-full h-full object-contain" />
           <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/30" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
         </div>

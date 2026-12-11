@@ -61,7 +61,7 @@ export default function Services() {
     <div>
       <section className="relative h-[48vh] min-h-[360px] flex items-center bg-black overflow-hidden">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/cars/dzire.jpg" alt="Services" className="absolute inset-0 w-full h-full object-cover opacity-60" />
+        <img src="/cars/dzire.jpg" alt="Services" className="absolute inset-0 w-full h-full bg-zinc-200 object-contain opacity-60" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent" />
         <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 w-full">
           <div className="text-[#F5B800] font-bold tracking-[0.2em] text-xs mb-3 uppercase">
@@ -85,7 +85,7 @@ export default function Services() {
                 <div>
                   <div className="relative">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={s.img} alt={s.title} className="h-44 w-full object-cover" />
+                    <img src={s.img} alt={s.title} className="h-44 w-full bg-zinc-100 object-contain p-2" />
                     <span className="absolute top-2.5 left-2.5 bg-black/80 backdrop-blur text-[#F5B800] text-[9.5px] font-extrabold px-2.5 py-0.5 rounded-full uppercase">
                       {s.category}
                     </span>

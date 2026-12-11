@@ -84,7 +84,7 @@ export default function Fleet() {
     <div>
       <section className="relative py-14 sm:py-20 bg-black text-white text-center overflow-hidden">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/cars/innova.jpg" alt="Fleet hero" className="absolute inset-0 w-full h-full object-cover opacity-35" />
+        <img src="/cars/innova.jpg" alt="Fleet hero" className="absolute inset-0 w-full h-full bg-zinc-200 object-contain opacity-35" />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/30" />
         <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-[#F5B800] font-bold tracking-[0.2em] text-xs mb-3 uppercase">OUR CURATED FLEET</div>
@@ -116,7 +116,7 @@ export default function Fleet() {
               <div key={v.name} className="bg-white rounded-[20px] sm:rounded-[24px] overflow-hidden border border-zinc-100 shadow-sm hover:shadow-premium transition flex flex-col justify-between">
                 <div>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={v.img} alt={v.name} className="h-48 w-full object-cover" />
+                  <img src={v.img} alt={v.name} className="h-48 w-full bg-zinc-100 object-contain p-2" />
                   <div className="p-5 sm:p-6">
                     <div className="text-[10px] font-bold tracking-[0.12em] text-emerald-800 uppercase">{v.tag}</div>
                     <h3 className="font-display text-lg sm:text-xl font-bold mt-1 text-zinc-900">{v.name}</h3>
