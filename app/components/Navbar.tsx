@@ -26,20 +26,17 @@ export default function Navbar() {
     >
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-2">
         {/* Logo */}
-        <Link href="/" aria-label="Siyaram Travels home" className="flex min-w-0 shrink-0 items-center gap-1.5 sm:gap-2.5 group">
-          <span className="h-12 w-12 shrink-0 overflow-hidden rounded-full bg-[#082452] ring-2 ring-[#F5B800] shadow-md sm:h-16 sm:w-16">
-            <Image
-              src="/siyaram-travels-logo.png"
-              alt="Siyaram Travels logo"
-              width={1254}
-              height={1254}
-              priority
-              sizes="(max-width: 640px) 48px, 64px"
-              className="h-full w-full rounded-full object-cover"
-            />
-          </span>
+        <Link href="/" aria-label="UK07 Taxi Service home" className="flex min-w-0 shrink-0 items-center gap-1.5 sm:gap-2.5 group">
+          <Image
+            src="/uk07-taxi-service-logo.png"
+            alt="UK07 Taxi Service logo"
+            width={256}
+            height={256}
+            priority
+            className="h-12 w-12 shrink-0 rounded-full bg-white object-contain ring-2 ring-[#F5B800] shadow-md sm:h-16 sm:w-16"
+          />
           <span className="font-display text-[12px] font-extrabold leading-tight tracking-wide text-white sm:text-base">
-            SIYARAM <span className="text-[#B7F000]">TRAVELS</span>
+            UK07 <span className="text-[#B7F000]">TAXI SERVICE</span>
           </span>
         </Link>
 
@@ -66,11 +63,11 @@ export default function Navbar() {
         {/* Right Actions */}
         <div className="flex items-center gap-2 sm:gap-3">
           <a
-            href="tel:+916399012525"
+            href="tel:+919758156365"
             className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold px-4 py-2.5 rounded-full border border-white/30 text-white hover:bg-white/10 transition"
           >
             <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
-            +91 63990 12525
+            +91 97581 56365
           </a>
           {/* Mobile toggle */}
           <button
@@ -98,7 +95,7 @@ export default function Navbar() {
             </Link>
           ))}
           <Link href="/book" onClick={() => setOpen(false)} className="col-span-2 mt-2 bg-black text-white px-4 py-3 rounded-xl text-sm font-bold text-center">BOOK A CAB OR TOUR →</Link>
-          <a href="tel:+916399012525" className="col-span-2 bg-[#F5B800] text-black px-4 py-3 rounded-xl text-sm font-bold text-center">CALL +91 63990 12525</a>
+          <a href="tel:+919758156365" className="col-span-2 bg-[#F5B800] text-black px-4 py-3 rounded-xl text-sm font-bold text-center">CALL +91 97581 56365</a>
         </nav>
       </div>
     </header>

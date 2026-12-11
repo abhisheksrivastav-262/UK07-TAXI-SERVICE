@@ -2,16 +2,16 @@ import Link from "next/link";
 import PricingSection from "../components/PricingSection";
 
 export const metadata = {
-  title: "Our Fleet | Siyaram Travels",
-  description: "Explore our fleet of Toyota Innova, Luxury Tempo Traveller, Maruti Ertiga and Swift Dzire for Dehradun, Mussoorie, Uttarakhand and Uttarakhand tours.",
+  title: "Our Fleet | UK07 Taxi Service",
+  description: "Explore Toyota Innova Crysta, Toyota Fortuner, Maruti Suzuki Ertiga Tour M, Swift Dzire and Luxury Tempo Traveller for Dehradun tours.",
 };
 
 const vehicles = [
   {
-    name: "Toyota Innova",
+    name: "Toyota Innova Crysta",
     category: "Mountain & Safari SUV",
     tag: "HILL & JUNGLE SAFARI SPECIAL",
-    img: "/cars/innova.jpg",
+    img: "/cars/innova-crysta.png",
     cap: "6-7 Passengers",
     lug: "4-5 Bags",
     feats: ["Powerful Mountain Climb", "High Ground Clearance", "Rear AC Vents", "Plush Seating"],
@@ -28,14 +28,24 @@ const vehicles = [
     for: "Corporate retreats, extended family groups, college reunions, Uttarakhand package tours",
   },
   {
-    name: "Maruti Ertiga",
+    name: "Maruti Suzuki Ertiga Tour M",
     category: "Family MPV",
     tag: "FAMILY COMFORT TOURING",
-    img: "/cars/ertiga.jpg",
+    img: "/cars/ertiga-tour-m.png",
     cap: "6 Passengers",
     lug: "3-4 Bags",
     feats: ["3-Row Flexible Seating", "Comfortable Suspension", "Dual AC", "Fuel Efficient"],
     for: "Family sightseeing, Dehradun Railway Station & Jolly Grant airport pickups, multi-day tours",
+  },
+  {
+    name: "Toyota Fortuner",
+    category: "Premium SUV",
+    tag: "PREMIUM OUTSTATION SUV",
+    img: "/cars/toyota-fortuner.png",
+    cap: "Up to 7 Passengers",
+    lug: "Spacious Luggage",
+    feats: ["Spacious SUV Cabin", "Air Conditioning", "Comfortable Long-Distance Ride", "Suitable for Hill Routes"],
+    for: "Premium outstation trips and comfortable hill journeys",
   },
   {
     name: "Swift Dzire",
@@ -63,7 +73,7 @@ export default function Fleet() {
             <span className="text-[#F5B800]">HILLS &amp; FORESTS</span>
           </h1>
           <p className="text-white/80 mt-3 max-w-2xl mx-auto text-xs sm:text-sm px-2 leading-relaxed">
-            Siyaram Travels offers top-tier, sanitized, hill-certified SUVs, Tempo Travellers, MPVs and Sedans. All vehicles driven by courteous, mountain-experienced drivers.
+            UK07 Taxi Service offers top-tier, sanitized, hill-certified SUVs, Tempo Travellers, MPVs and Sedans. All vehicles driven by courteous, mountain-experienced drivers.
           </p>
         </div>
       </section>
@@ -78,10 +88,10 @@ export default function Fleet() {
               <h2 className="font-display text-xl sm:text-3xl font-bold text-zinc-900">Vehicle Specifications</h2>
               <p className="text-xs sm:text-sm text-zinc-500 mt-1">Selected premium models suitable for Uttarakhand mountain roads and forest safaris.</p>
             </div>
-            <a href="tel:+916399012525" className="text-xs sm:text-sm font-bold text-black underline">Need guidance? Call +91 63990 12525</a>
+            <a href="tel:+919758156365" className="text-xs sm:text-sm font-bold text-black underline">Need guidance? Call +91 97581 56365</a>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 sm:gap-6">
             {vehicles.map((v) => (
               <div key={v.name} className="bg-white rounded-[20px] sm:rounded-[24px] overflow-hidden border border-zinc-100 shadow-sm hover:shadow-premium transition flex flex-col justify-between">
                 <div>

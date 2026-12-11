@@ -3,11 +3,11 @@ import Link from "next/link";
 
 const fleet = [
   {
-    name: "Toyota Innova",
+    name: "Toyota Innova Crysta",
     model: "Hill & Safari SUV",
     tag: "MOST POPULAR FOR HILLS",
     icon: "✦",
-    img: "/cars/innova.jpg",
+    img: "/cars/innova-crysta.png",
     capacity: "6-7 Passengers",
     luggage: "4-5 Bags",
     bestFor: "Dehradun steep hills, Mussoorie roads & Uttarakhand jungle safaris",
@@ -37,11 +37,11 @@ const fleet = [
     popular: false,
   },
   {
-    name: "Maruti Ertiga",
-    model: "Comfort Family MPV",
+    name: "Maruti Suzuki Ertiga Tour M",
+    model: "Family MPV",
     tag: "FAMILY FAVOURITE",
     icon: "◈",
-    img: "/cars/ertiga.jpg",
+    img: "/cars/ertiga-tour-m.png",
     capacity: "6 Passengers",
     luggage: "3-4 Bags",
     bestFor: "Family sightseeing, Dehradun Railway Station & Jolly Grant airport transfers",
@@ -50,6 +50,23 @@ const fleet = [
       "Individual AC Vents",
       "Smooth Mountain Suspension",
       "Comfortable Legroom",
+    ],
+    popular: false,
+  },
+  {
+    name: "Toyota Fortuner",
+    model: "Premium SUV",
+    tag: "PREMIUM OUTSTATION SUV",
+    icon: "◆",
+    img: "/cars/toyota-fortuner.png",
+    capacity: "Up to 7 Passengers",
+    luggage: "Spacious Luggage",
+    bestFor: "Premium outstation journeys and comfortable hill travel",
+    features: [
+      "Spacious SUV Cabin",
+      "Comfortable Long-Distance Ride",
+      "Air Conditioning",
+      "Suitable for Hill Routes",
     ],
     popular: false,
   },
@@ -80,7 +97,7 @@ export default function PricingSection({ compact = false }: { compact?: boolean 
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
             <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 rounded-full px-4 py-1.5 text-xs font-bold tracking-wide text-emerald-800 uppercase">
               <span className="w-1.5 h-1.5 bg-[#F5B800] rounded-full animate-pulse" />
-              SIYARAM TRAVELS FLEET
+              UK07 TAXI SERVICE FLEET
             </div>
             <h2 className="font-display text-[26px] sm:text-4xl font-bold mt-4 leading-tight">
               Curated Vehicles for <span className="text-[#D4A000]">Hills &amp; Uttarakhand</span>
@@ -92,7 +109,7 @@ export default function PricingSection({ compact = false }: { compact?: boolean 
         )}
 
         {/* Fleet Cards (No car rates) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 sm:gap-6">
           {fleet.map((p) => {
             return (
               <div
@@ -181,10 +198,10 @@ export default function PricingSection({ compact = false }: { compact?: boolean 
             <span className="font-bold">Service Regions:</span> Dehradun • Mussoorie • Rishikesh • Haridwar • Nainital (Rishikesh, Jim Corbett National Park, Rajaji National Park) • Dehradun • Jolly Grant Airport • Dehradun Railway Station.
           </div>
           <a
-            href="tel:+916399012525"
+            href="tel:+919758156365"
             className="shrink-0 text-center bg-zinc-900 hover:bg-black text-white px-6 py-3 rounded-full font-bold text-xs whitespace-nowrap min-h-[42px] flex items-center justify-center gap-1.5"
           >
-            <span>☎</span> Call Desk +91 63990 12525
+            <span>☎</span> Call Desk +91 97581 56365
           </a>
         </div>
       </div>

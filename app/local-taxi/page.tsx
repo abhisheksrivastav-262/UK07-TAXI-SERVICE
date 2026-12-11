@@ -1,8 +1,8 @@
 import BookingForm from "../components/BookingForm";
 
 export const metadata = {
-  title: "Local Sightseeing & Taxi | Siyaram Travels",
-  description: "Local taxi, sightseeing and hourly cab rentals in Dehradun, Mussoorie, Uttarakhand and Dehradun. Call +91 63990 12525.",
+  title: "Local Sightseeing & Taxi | UK07 Taxi Service",
+  description: "Local taxi, sightseeing and hourly cab rentals in Dehradun, Mussoorie, Uttarakhand and Dehradun. Call +91 97581 56365.",
 };
 
 export default function LocalTaxi() {
@@ -20,7 +20,7 @@ export default function LocalTaxi() {
             EXPLORE DEHRADUN, MUSSOORIE <br /><span className="text-[#F5B800]">&amp; UTTARAKHAND WITH EASE</span>
           </h1>
           <p className="text-white/80 mt-3 max-w-xl text-xs sm:text-sm leading-relaxed">
-            Local taxi and hourly rental service for city travel, marketplace hopping, attraction transfers, local attractions and point-to-point sightseeing. Call +91 63990 12525.
+            Local taxi and hourly rental service for city travel, marketplace hopping, attraction transfers, local attractions and point-to-point sightseeing. Call +91 97581 56365.
           </p>
         </div>
       </section>
@@ -46,12 +46,12 @@ export default function LocalTaxi() {
               ))}
             </div>
             <div className="mt-8 bg-zinc-900 text-white rounded-2xl p-6">
-              <h3 className="font-bold text-base text-[#F5B800]">Why riders choose Siyaram Travels</h3>
+              <h3 className="font-bold text-base text-[#F5B800]">Why riders choose UK07 Taxi Service</h3>
               <ul className="mt-3 space-y-2 text-xs sm:text-sm text-white/80">
                 <li>• Experienced mountain drivers who know every local viewpoint and shortcut</li>
                 <li>• Transparent fixed and per-km pricing with no hidden bargaining</li>
                 <li>• Clean, sanitized vehicles with fresh air &amp; mountain-ready brakes</li>
-                <li>• Direct assistance via phone / WhatsApp at +91 63990 12525</li>
+                <li>• Direct assistance via phone / WhatsApp at +91 97581 56365</li>
               </ul>
             </div>
           </div>

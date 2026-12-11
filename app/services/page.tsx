@@ -1,8 +1,8 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Uttarakhand Cab & Sightseeing Services | Siyaram Travels",
-  description: "Cab rental, sightseeing, airport transfers and Uttarakhand tours from Dehradun. Call +91 63990 12525.",
+  title: "Uttarakhand Cab & Sightseeing Services | UK07 Taxi Service",
+  description: "Cab rental, sightseeing, airport transfers and Uttarakhand tours from Dehradun. Call +91 97581 56365.",
 };
 
 const services = [
@@ -57,14 +57,14 @@ export default function Services() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent" />
         <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 w-full">
           <div className="text-[#F5B800] font-bold tracking-[0.2em] text-xs mb-3 uppercase">
-            SIYARAM TRAVELS (SIYARAM TRAVELS)
+            UK07 TAXI SERVICE (UK07 TAXI SERVICE)
           </div>
           <h1 className="font-display text-3xl sm:text-5xl font-black text-white leading-tight">
             Cab &amp; Sightseeing Services <br />
             <span className="text-[#F5B800]">in Uttarakhand from Dehradun</span>
           </h1>
           <p className="text-white/80 mt-3 text-xs sm:text-sm max-w-xl">
-            From local sightseeing to outstation journeys, travel comfortably with our vehicle fleet. Call or WhatsApp to plan your route. Call +91 63990 12525.
+            From local sightseeing to outstation journeys, travel comfortably with our vehicle fleet. Call or WhatsApp to plan your route. Call +91 97581 56365.
           </p>
         </div>
       </section>
@@ -113,8 +113,8 @@ export default function Services() {
               <Link href="/book" className="bg-black text-white px-7 py-3 rounded-full font-bold text-sm min-h-[44px] flex items-center justify-center">
                 Send Custom Enquiry
               </Link>
-              <a href="tel:+916399012525" className="bg-[#F5B800] text-black px-7 py-3 rounded-full font-bold text-sm min-h-[44px] flex items-center justify-center">
-                Call Desk: +91 63990 12525
+              <a href="tel:+919758156365" className="bg-[#F5B800] text-black px-7 py-3 rounded-full font-bold text-sm min-h-[44px] flex items-center justify-center">
+                Call Desk: +91 97581 56365
               </a>
             </div>
           </div>

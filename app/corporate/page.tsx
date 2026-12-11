@@ -11,7 +11,7 @@ export default function Corporate() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/85 to-transparent" />
         <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 w-full">
           <div className="text-[#F5B800] font-bold tracking-[0.2em] text-xs mb-3 uppercase">
-            SIYARAM TRAVELS (SIYARAM TRAVELS)
+            UK07 TAXI SERVICE (UK07 TAXI SERVICE)
           </div>
           <h1 className="font-display text-3xl sm:text-5xl font-black text-white leading-tight">
             CORPORATE OFFSITES &amp; <br /><span className="text-[#F5B800]">GROUP TOURS IN UTTARAKHAND</span>
@@ -63,8 +63,8 @@ export default function Corporate() {
                     const details = Array.from(formData.entries())
                       .map(([label, value]) => `${label}: ${String(value).trim() || "Not provided"}`)
                       .join("\n");
-                    const message = `Namaste Siyaram Travels!\nNew corporate/group travel enquiry:\n${details}`;
-                    window.location.assign(`https://wa.me/916399012525?text=${encodeURIComponent(message)}`);
+                    const message = `Namaste UK07 Taxi Service!\nNew corporate/group travel enquiry:\n${details}`;
+                    window.location.assign(`https://wa.me/919758156365?text=${encodeURIComponent(message)}`);
                     setSent(true);
                   }}
                   className="mt-6 grid gap-3"
@@ -100,8 +100,8 @@ export default function Corporate() {
                 <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl mx-auto">✓</div>
                 <h3 className="font-bold text-lg mt-4 text-zinc-900">Enquiry Received!</h3>
                 <p className="text-sm text-zinc-500 mt-2">Our corporate desk will contact you shortly with a personalized proposal.</p>
-                <a href="tel:+916399012525" className="mt-4 inline-flex bg-[#F5B800] text-black px-6 py-3 rounded-full font-bold text-sm">
-                  Call +91 63990 12525
+                <a href="tel:+919758156365" className="mt-4 inline-flex bg-[#F5B800] text-black px-6 py-3 rounded-full font-bold text-sm">
+                  Call +91 97581 56365
                 </a>
               </div>
             )}

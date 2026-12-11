@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import Image from "next/image";
 
 type Props = {
   variant?: "hero" | "card" | "full";
@@ -7,29 +8,40 @@ type Props = {
 };
 
 const VEHICLES = {
-  Innova: {
-    name: "Toyota Innova (Hill & Safari SUV)",
+  InnovaCrysta: {
+    name: "Toyota Innova Crysta",
     category: "SUV • 6-7 Seater",
     sub: "6-7 Passengers • 4-5 Bags • AC • High Ground Clearance",
     ideal: "Dehradun steep hills, Mussoorie scenic circuits & Uttarakhand jungle safaris",
+    image: "/cars/innova-crysta.png",
   },
   Traveller: {
-    name: "Luxury Tempo Traveller (Group Tour)",
+    name: "Luxury Tempo Traveller",
     category: "Minibus • 12-16 Seater",
     sub: "12-16 Passengers • Reclining Pushback Seats • Extra Luggage Bay",
     ideal: "Extended family tours, corporate offsites, college groups & Uttarakhand tour",
+    image: "/cars/traveller.jpg",
   },
-  Ertiga: {
-    name: "Maruti Ertiga (Family MPV)",
+  ErtigaTourM: {
+    name: "Maruti Suzuki Ertiga Tour M",
     category: "MPV • 6 Seater",
     sub: "6 Passengers • 3-4 Bags • Dual AC • Comfortable Suspension",
     ideal: "Family sightseeing, Dehradun Railway Station & Jolly Grant airport transfers",
+    image: "/cars/ertiga-tour-m.png",
+  },
+  Fortuner: {
+    name: "Toyota Fortuner",
+    category: "Premium SUV • 7 Seater",
+    sub: "Up to 7 Passengers • AC • Spacious SUV",
+    ideal: "Premium outstation trips and comfortable hill journeys",
+    image: "/cars/toyota-fortuner.png",
   },
   Sedan: {
-    name: "Swift Dzire (Executive AC Sedan)",
+    name: "Swift Dzire",
     category: "Sedan • 4 Seater",
     sub: "4 Passengers • 2 Bags • Chilled AC • Smooth Ride",
     ideal: "Couples, small families, Dehradun city & airport transfers",
+    image: "/cars/dzire.jpg",
   },
 } as const;
 
@@ -40,9 +52,9 @@ export default function BookingForm({ variant = "hero", title }: Props) {
     date: "",
     returnDate: "",
     time: "",
-    rideType: "Dehradun Hill Tour",
+    rideType: "",
     passengers: "2",
-    vehicle: "Innova" as keyof typeof VEHICLES,
+    vehicle: "InnovaCrysta" as keyof typeof VEHICLES,
     km: "",
     name: "",
     phone: "",
@@ -50,7 +62,17 @@ export default function BookingForm({ variant = "hero", title }: Props) {
   });
   const [errors, setErrors] = useState<Record<string, string>>({});
 
-  const selected = VEHICLES[form.vehicle] || VEHICLES.Innova;
+  useEffect(() => {
+    const requestedName = new URLSearchParams(window.location.search).get("vehicle")?.trim().toLowerCase();
+    if (!requestedName) return;
+
+    const match = Object.entries(VEHICLES).find(
+      ([key, vehicle]) => key.toLowerCase() === requestedName || vehicle.name.toLowerCase() === requestedName,
+    );
+    if (match) setForm((current) => ({ ...current, vehicle: match[0] as keyof typeof VEHICLES }));
+  }, []);
+
+  const selected = VEHICLES[form.vehicle] || VEHICLES.InnovaCrysta;
 
   const validate = () => {
     const e: Record<string, string> = {};
@@ -67,7 +89,7 @@ export default function BookingForm({ variant = "hero", title }: Props) {
     e.preventDefault();
     if (!validate()) return;
     const message = [
-      "Namaste Siyaram Travels!",
+      "Namaste UK07 Taxi Service!",
       "New cab and Uttarakhand tour enquiry:",
       `Name: ${form.name.trim()}`,
       `Phone: ${form.phone.trim()}`,
@@ -82,7 +104,7 @@ export default function BookingForm({ variant = "hero", title }: Props) {
       `Additional details: ${form.notes.trim() || "None"}`,
     ].join("\n");
 
-    const whatsappUrl = `https://wa.me/916399012525?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/919758156365?text=${encodeURIComponent(message)}`;
     window.location.assign(whatsappUrl);
   };
 
@@ -94,11 +116,11 @@ export default function BookingForm({ variant = "hero", title }: Props) {
   return (
     <form
       onSubmit={onSubmit}
-      className={`bg-white rounded-[20px] sm:rounded-[24px] shadow-premium border border-zinc-100 ${isHero ? "p-4 sm:p-6" : "p-6 sm:p-8"}`}
+      className={`w-full min-w-0 bg-white rounded-[20px] sm:rounded-[24px] shadow-premium border border-zinc-100 ${isHero ? "p-3.5 sm:p-6" : "p-4 sm:p-8"}`}
     >
       {title && <h3 className="font-display text-xl font-bold mb-4">{title}</h3>}
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-3.5">
+      <div className="grid min-w-0 grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3.5">
         {/* Pickup / Origin */}
         <div>
           <label className="text-[11px] font-bold tracking-[0.12em] text-zinc-500 mb-1 block">
@@ -173,10 +195,23 @@ export default function BookingForm({ variant = "hero", title }: Props) {
         <div>
           <label className="text-[11px] font-bold tracking-[0.12em] text-zinc-500 mb-1 block">TOUR / SERVICE TYPE</label>
           <select
+            required
             value={form.rideType}
             onChange={(e) => setForm({ ...form, rideType: e.target.value })}
             className={inputBase}
           >
+            <option value="" disabled>Select a route or service</option>
+            <option>Dehradun to Delhi</option>
+            <option>Delhi to Dehradun</option>
+            <option>Haridwar to Delhi</option>
+            <option>Delhi to Haridwar</option>
+            <option>Rishikesh to Delhi</option>
+            <option>Delhi to Rishikesh</option>
+            <option>Mussoorie to Delhi</option>
+            <option>Delhi to Mussoorie</option>
+            <option>Chandigarh to Dehradun</option>
+            <option>Dehradun to Chandigarh</option>
+            <option disabled>──────────</option>
             <option>Dehradun Sightseeing (Robber’s Cave &amp; Loop)</option>
             <option>Mussoorie Scenic Tour</option>
             <option>Uttarakhand Jungle Safari (Rajaji National Park / Jim Corbett National Park)</option>
@@ -187,18 +222,28 @@ export default function BookingForm({ variant = "hero", title }: Props) {
         </div>
 
         {/* Vehicle Selection */}
-        <div>
-          <label className="text-[11px] font-bold tracking-[0.12em] text-zinc-700 mb-1 block">CHOOSE VEHICLE</label>
-          <select
-            value={form.vehicle}
-            onChange={(e) => setForm({ ...form, vehicle: e.target.value as keyof typeof VEHICLES })}
-            className={`${inputBase} font-bold bg-white`}
-          >
-            <option value="Innova">Toyota Innova (Mountain &amp; Safari SUV)</option>
-            <option value="Traveller">Luxury Tempo Traveller (12-16 Seater)</option>
-            <option value="Ertiga">Maruti Ertiga (Comfort Family MPV)</option>
-            <option value="Sedan">Swift Dzire (Executive AC Sedan)</option>
-          </select>
+        <div className="sm:col-span-2 min-w-0">
+          <label className="text-[11px] font-bold tracking-[0.12em] text-zinc-700 mb-2 block">CHOOSE VEHICLE</label>
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+            {Object.entries(VEHICLES).map(([key, vehicle]) => {
+              const active = form.vehicle === key;
+              return (
+                <button
+                  key={key}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => setForm({ ...form, vehicle: key as keyof typeof VEHICLES })}
+                  className={`min-w-0 overflow-hidden rounded-xl border-2 text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5B800] ${active ? "border-[#D4A000] bg-amber-50 shadow-sm" : "border-zinc-200 bg-white hover:border-zinc-400"}`}
+                >
+                  <span className="relative block h-20 w-full bg-zinc-100 sm:h-24">
+                    <Image src={vehicle.image} alt={vehicle.name} fill sizes="(max-width: 640px) 45vw, 180px" className="object-contain p-1" />
+                  </span>
+                  <span className="block min-h-10 px-2 py-2 text-xs font-bold leading-tight text-zinc-900 sm:text-sm">{vehicle.name}</span>
+                  <span className="block px-2 pb-2 text-[10px] leading-tight text-zinc-500 sm:text-xs">{vehicle.category}</span>
+                </button>
+              );
+            })}
+          </div>
         </div>
 
         {/* Pax / Guests */}
@@ -275,13 +320,13 @@ export default function BookingForm({ variant = "hero", title }: Props) {
 
       <div className="mt-2.5 grid grid-cols-2 gap-2">
         <a
-          href="tel:+916399012525"
+          href="tel:+919758156365"
           className="text-center bg-zinc-900 text-white py-3 rounded-full text-xs font-bold hover:bg-black transition min-h-[44px] flex items-center justify-center"
         >
-          CALL +91 63990 12525
+          CALL +91 97581 56365
         </a>
         <a
-          href="https://wa.me/916399012525?text=Namaste%20Siyaram%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
+          href="https://wa.me/919758156365?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
           target="_blank"
           className="text-center bg-[#25D366] text-white py-3 rounded-full text-xs font-bold hover:bg-[#20b858] transition min-h-[44px] flex items-center justify-center gap-1"
         >
@@ -290,7 +335,7 @@ export default function BookingForm({ variant = "hero", title }: Props) {
       </div>
 
       <p className="text-[11px] text-center text-zinc-400 mt-2.5">
-        Siyaram Travels • Serving Dehradun • Mussoorie • Rishikesh • Haridwar • Nainital
+        UK07 Taxi Service • Serving Dehradun • Mussoorie • Rishikesh • Haridwar • Nainital
       </p>
     </form>
   );

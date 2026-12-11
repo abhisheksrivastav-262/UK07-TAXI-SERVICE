@@ -3,8 +3,8 @@ import DestinationGallery from "../components/DestinationGallery";
 import { featuredDestinations } from "../data/destinations";
 
 export const metadata = {
-  title: "Uttarakhand Outstation & Tour Cabs | Siyaram Travels",
-  description: "Outstation cabs and holiday tour packages across Dehradun, Mussoorie, Rishikesh, Haridwar, Nainital, Jim Corbett, Tehri Lake and Auli. Call +91 63990 12525.",
+  title: "Uttarakhand Outstation & Tour Cabs | UK07 Taxi Service",
+  description: "Outstation cabs and holiday tour packages across Dehradun, Mussoorie, Rishikesh, Haridwar, Nainital, Jim Corbett, Tehri Lake and Auli. Call +91 97581 56365.",
 };
 
 export default function Outstation() {
@@ -20,7 +20,7 @@ export default function Outstation() {
             EXPLORE THE WONDERS OF <br /><span className="text-[#F5B800]">UTTARAKHAND &amp; HILLS</span>
           </h1>
           <p className="text-white/80 mt-3 max-w-xl text-xs sm:text-sm leading-relaxed">
-            Siyaram Travels offers reliable outstation journeys across Dehradun, Mussoorie, Uttarakhand, and beyond — one-way drops, multi-day circuits, and round trips.
+            UK07 Taxi Service offers reliable outstation journeys across Dehradun, Mussoorie, Uttarakhand, and beyond — one-way drops, multi-day circuits, and round trips.
           </p>
         </div>
       </section>
@@ -44,7 +44,7 @@ export default function Outstation() {
           </div>
 
           <h2 className="font-display text-2xl font-bold mt-12 text-zinc-900">Popular Holiday Destinations</h2>
-          <p className="text-xs text-zinc-400 mt-1">Book a cab for local sightseeing or an outstation tour. Call +91 63990 12525.</p>
+          <p className="text-xs text-zinc-400 mt-1">Book a cab for local sightseeing or an outstation tour. Call +91 97581 56365.</p>
 
           <div className="mt-6">
             <DestinationGallery places={featuredDestinations} compact />
@@ -62,8 +62,8 @@ export default function Outstation() {
               <Link href="/book" className="bg-[#F5B800] text-black px-6 py-3.5 rounded-full font-bold text-sm text-center">
                 Book Outstation Tour
               </Link>
-              <a href="tel:+916399012525" className="border border-white/20 text-white px-6 py-3.5 rounded-full font-bold text-sm text-center hover:bg-white hover:text-black transition">
-                Call +91 63990 12525
+              <a href="tel:+919758156365" className="border border-white/20 text-white px-6 py-3.5 rounded-full font-bold text-sm text-center hover:bg-white hover:text-black transition">
+                Call +91 97581 56365
               </a>
             </div>
           </div>

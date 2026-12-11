@@ -14,9 +14,9 @@ export default function Home() {
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 text-black">
           {[
             ["Cab & Tour Booking", "One-stop trip planning"],
-            ["Mountain & Safari Cabs", "Innova, Tempo Traveller, Ertiga & Dzire"],
+            ["Tour Vehicles", "Innova Crysta, Fortuner, Ertiga Tour M, Dzire & Tempo Traveller"],
             ["Uttarakhand Sightseeing", "Dehradun, Mussoorie, Rishikesh & more"],
-            ["Call or WhatsApp", "+91 63990 12525"],
+            ["Call or WhatsApp", "+91 97581 56365"],
           ].map(([t, d]) => (
             <div key={t} className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-full bg-black text-[#F5B800] flex items-center justify-center text-sm font-bold shrink-0">
@@ -31,14 +31,14 @@ export default function Home() {
         </div>
       </section>
 
-      {/* About Siyaram Travels */}
+      {/* About UK07 Taxi Service */}
       <section className="py-12 sm:py-16 lg:py-24 bg-white">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
           <div className="relative">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/cars/traveller.jpg"
-              alt="Siyaram Travels Tour"
+              alt="UK07 Taxi Service Tour"
               className="rounded-[20px] sm:rounded-[24px] object-cover w-full h-[320px] sm:h-[430px] shadow-premium"
             />
             <div className="absolute -bottom-6 -right-2 sm:right-6 bg-black text-white rounded-2xl p-5 sm:p-6 shadow-premium max-w-[270px] border border-zinc-800">
@@ -46,23 +46,23 @@ export default function Home() {
               <div className="text-xs sm:text-sm font-semibold mt-0.5">Cab &amp; Tour Support</div>
               <div className="text-[11px] text-white/70 mt-1">Dehradun, Uttarakhand</div>
               <a
-                href="tel:+916399012525"
+                href="tel:+919758156365"
                 className="mt-3 inline-flex bg-[#F5B800] text-black text-xs font-extrabold px-4 py-2.5 rounded-full shadow hover:bg-[#e0a800] transition min-h-[38px] items-center"
               >
-                Call +91 63990 12525
+                Call +91 97581 56365
               </a>
             </div>
           </div>
           <div>
             <div className="text-emerald-700 font-bold tracking-[0.18em] text-xs mb-2 uppercase">
-              ABOUT SIYARAM TRAVELS
+              ABOUT UK07 TAXI SERVICE
             </div>
             <h2 className="font-display text-2xl sm:text-4xl font-bold leading-tight text-zinc-900">
               See More of <br />
               <span className="text-[#D4A000]">Uttarakhand with Local Travel</span>
             </h2>
             <p className="mt-4 text-zinc-600 leading-relaxed text-sm sm:text-base">
-              Welcome to <strong>Siyaram Travels</strong>, based in <strong>Dehradun, Uttarakhand</strong>. We help visitors discover the state’s mountain scenery, riverside towns, temples, forests and hill stations with convenient local and outstation travel.
+              Welcome to <strong>UK07 Taxi Service</strong>, based in <strong>Dehradun, Uttarakhand</strong>. We help visitors discover the state’s mountain scenery, riverside towns, temples, forests and hill stations with convenient local and outstation travel.
             </p>
             <p className="mt-3 text-zinc-600 leading-relaxed text-sm">
               Plan a trip to Mussoorie, Rishikesh, Haridwar, Nainital, Jim Corbett or Auli. Choose from the same vehicle fleet shown below and contact us to arrange your route.
@@ -93,10 +93,10 @@ export default function Home() {
                 Book a Trip →
               </Link>
               <a
-                href="tel:+916399012525"
+                href="tel:+919758156365"
                 className="inline-flex border border-zinc-300 text-zinc-800 px-6 py-3.5 rounded-full font-bold text-sm hover:bg-zinc-50 transition min-h-[44px] items-center"
               >
-                Call +91 63990 12525
+                Call +91 97581 56365
               </a>
             </div>
           </div>
@@ -194,30 +194,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-zinc-950 py-12 sm:py-16 text-white">
-        <div className="mx-auto grid max-w-[1280px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-          <div>
-            <div className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-[#F5B800]">UTTARAKHAND • PICTURES &amp; VIDEO</div>
-            <h2 className="font-display text-2xl font-bold sm:text-4xl">A glimpse of the hills, rivers and valleys</h2>
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-white/70">
-              Explore Nainital, Mussoorie, Rishikesh, Haridwar, Auli, Jim Corbett and the Himalayan river valleys. See all destination photos in our gallery and watch the Uttarakhand Tourism video gallery.
-            </p>
-            <Link href="/gallery" className="mt-5 inline-flex rounded-full bg-[#F5B800] px-6 py-3 text-sm font-bold text-black">VIEW DESTINATION GALLERY →</Link>
-          </div>
-          <div className="aspect-video overflow-hidden rounded-2xl border border-white/10 bg-black shadow-premium">
-            <iframe
-              className="h-full w-full"
-              src="https://www.youtube-nocookie.com/embed/videoseries?list=UUX7c5KGrPjG8tzna7xhro4g"
-              title="Uttarakhand Tourism video gallery"
-              loading="lazy"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-            />
-          </div>
-        </div>
-      </section>
-
       <section className="bg-zinc-50 py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <div className="mb-7 flex flex-col gap-3 sm:mb-9 sm:flex-row sm:items-end sm:justify-between">
@@ -232,7 +208,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Selected Vehicles - Innova, Tempo Traveller, Ertiga, Dzire (No car rates) */}
+      {/* Selected Vehicles (No car rates) */}
       <section className="py-12 sm:py-16 lg:py-20 bg-white">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
@@ -247,16 +223,16 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 sm:gap-6">
             {[
               {
-                n: "Toyota Innova",
+                n: "Toyota Innova Crysta",
                 cat: "Hill & Jungle Safari SUV",
                 f: "Mountain Power • 6-7 Seater • Large Boot",
                 p: "6-7",
                 l: "4-5 Bags",
                 status: "Available on Enquiry",
-                img: "/cars/innova.jpg",
+                img: "/cars/innova-crysta.png",
                 badge: "MOST POPULAR FOR HILLS",
               },
               {
@@ -270,14 +246,24 @@ export default function Home() {
                 badge: "FOR BIG GROUPS",
               },
               {
-                n: "Maruti Ertiga",
+                n: "Maruti Suzuki Ertiga Tour M",
                 cat: "Comfort Family MPV",
                 f: "Spacious Interior • Rear AC • Family Choice",
                 p: "6",
                 l: "4 Bags",
                 status: "Available on Enquiry",
-                img: "/cars/ertiga.jpg",
+                img: "/cars/ertiga-tour-m.png",
                 badge: "FAMILY FAVOURITE",
+              },
+              {
+                n: "Toyota Fortuner",
+                cat: "Premium SUV",
+                f: "Premium Outstation Trips • Spacious Cabin • Hill Routes",
+                p: "Up to 7",
+                l: "Spacious Luggage",
+                status: "Available on Enquiry",
+                img: "/cars/toyota-fortuner.png",
+                badge: "PREMIUM SUV",
               },
               {
                 n: "Swift Dzire",
@@ -372,6 +358,16 @@ export default function Home() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             {[
+              { r: "Dehradun → Delhi", d: "One-way and return taxi service between Dehradun and Delhi" },
+              { r: "Delhi → Dehradun", d: "Door-to-door pickup and drop from Delhi to Dehradun" },
+              { r: "Haridwar → Delhi", d: "Comfortable outstation cab from Haridwar to Delhi" },
+              { r: "Delhi → Haridwar", d: "Direct taxi service from Delhi to Haridwar" },
+              { r: "Rishikesh → Delhi", d: "Book a cab from Rishikesh to Delhi" },
+              { r: "Delhi → Rishikesh", d: "Direct pickup from Delhi to Rishikesh" },
+              { r: "Mussoorie → Delhi", d: "Hill station pickup and drop to Delhi" },
+              { r: "Delhi → Mussoorie", d: "Delhi to Mussoorie outstation taxi service" },
+              { r: "Chandigarh → Dehradun", d: "Taxi service between Chandigarh and Dehradun" },
+              { r: "Dehradun → Chandigarh", d: "Direct outstation cab from Dehradun to Chandigarh" },
               { r: "Jolly Grant Airport → Dehradun", d: "Convenient pickup and drop in Dehradun" },
               { r: "Dehradun Railway Station → Dehradun", d: "Smooth hill climb with verified mountain drivers" },
               { r: "Dehradun / Dehradun Railway Station → Mussoorie", d: "Scenic drive up to Mussoorie" },
@@ -426,11 +422,11 @@ export default function Home() {
                   Plan Your Trip →
                 </Link>
                 <a
-                  href="https://wa.me/916399012525?text=Namaste%20Siyaram%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
+                  href="https://wa.me/919758156365?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
                   target="_blank"
                   className="bg-white text-black px-7 py-3.5 rounded-full font-bold text-sm hover:bg-zinc-100 transition text-center min-h-[44px] flex items-center justify-center gap-1.5"
                 >
-                  <span>✆</span> WhatsApp Siyaram Travels
+                  <span>✆</span> WhatsApp UK07 Taxi Service
                 </a>
               </div>
             </div>
@@ -441,7 +437,7 @@ export default function Home() {
       {/* Final Call to Action */}
       <section className="py-12 sm:py-16 lg:py-20 bg-[#F5B800] pb-[96px] sm:pb-16 text-black">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="text-xs font-bold tracking-[0.2em] mb-2 uppercase">SIYARAM TRAVELS</div>
+          <div className="text-xs font-bold tracking-[0.2em] mb-2 uppercase">UK07 TAXI SERVICE</div>
           <h2 className="font-display font-black text-3xl sm:text-5xl tracking-tight leading-tight">
             PLAN YOUR UTTARAKHAND TRAVELS TODAY
           </h2>
@@ -456,10 +452,10 @@ export default function Home() {
               BOOK YOUR TRIP →
             </Link>
             <a
-              href="tel:+916399012525"
+              href="tel:+919758156365"
               className="bg-white text-black px-8 py-4 rounded-full font-bold text-sm min-h-[48px] flex items-center justify-center hover:bg-zinc-100 transition shadow"
             >
-              CALL +91 63990 12525
+              CALL +91 97581 56365
             </a>
           </div>
         </div>

@@ -25,14 +25,24 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    default: "Siyaram Travels | Uttarakhand Tours & Taxi Service from Dehradun",
-    template: "%s | Siyaram Travels",
+    default: "UK07 Taxi Service | Dehradun to Delhi Taxi & Outstation Cabs",
+    template: "%s | UK07 Taxi Service",
   },
   description:
-    "Siyaram Travels offers cab service, sightseeing tours and travel across Uttarakhand from Dehradun. Call or WhatsApp +91 63990 12525.",
+    "UK07 Taxi Service, ISBT Haridwar Bypass Road, Namdev Punjabi Colony, Dehradun. WhatsApp +91 97581 56365 for Dehradun, Delhi, Haridwar, Rishikesh, Mussoorie and Chandigarh routes.",
   keywords: [
-    "Siyaram Travels",
+    "UK07 Taxi Service",
     "Dehradun Taxi Service",
+    "Dehradun to Delhi Taxi",
+    "Delhi to Dehradun Taxi",
+    "Haridwar to Delhi Taxi",
+    "Delhi to Haridwar Taxi",
+    "Rishikesh to Delhi Taxi",
+    "Delhi to Rishikesh Taxi",
+    "Mussoorie to Delhi Taxi",
+    "Delhi to Mussoorie Taxi",
+    "Chandigarh to Dehradun Taxi",
+    "Dehradun to Chandigarh Taxi",
     "Mussoorie Taxi Booking",
     "Rishikesh Taxi Service",
     "Haridwar Taxi Service",
@@ -45,8 +55,8 @@ export const metadata: Metadata = {
     "Dehradun Car Rental",
   ],
   openGraph: {
-    title: "Siyaram Travels - Uttarakhand Tours & Taxi",
-    description: "Explore Uttarakhand with Siyaram Travels. Dehradun based cab service, sightseeing tours and easy booking by call or WhatsApp.",
+    title: "UK07 Taxi Service - Uttarakhand Tours & Taxi",
+    description: "Explore Uttarakhand with UK07 Taxi Service. Dehradun based cab service, sightseeing tours and easy booking by call or WhatsApp.",
     type: "website",
   },
 };
@@ -69,16 +79,17 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "TravelAgency",
-              name: "Siyaram Travels",
-              telephone: "+916399012525",
+              name: "UK07 Taxi Service",
+              telephone: "+919758156365",
               address: {
                 "@type": "PostalAddress",
+                streetAddress: "ISBT Haridwar Bypass Road, Namdev Punjabi Colony, near Ashok Leyland Service Centre",
                 addressLocality: "Dehradun",
                 addressRegion: "Uttarakhand",
                 addressCountry: "IN",
               },
-              areaServed: ["Dehradun", "Mussoorie", "Rishikesh", "Haridwar", "Nainital", "Jim Corbett", "Auli", "Uttarakhand"],
-              serviceType: ["Taxi and Cab Booking", "Sightseeing Tours", "Uttarakhand Tour Packages", "Airport Transfers"],
+              areaServed: ["Dehradun", "Delhi", "Haridwar", "Rishikesh", "Mussoorie", "Chandigarh"],
+              serviceType: ["Dehradun to Delhi Taxi", "Delhi to Dehradun Taxi", "Haridwar to Delhi Taxi", "Delhi to Haridwar Taxi", "Rishikesh to Delhi Taxi", "Delhi to Rishikesh Taxi", "Mussoorie to Delhi Taxi", "Delhi to Mussoorie Taxi", "Chandigarh to Dehradun Taxi", "Dehradun to Chandigarh Taxi"],
             }),
           }}
         />

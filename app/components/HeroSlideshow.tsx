@@ -3,9 +3,10 @@ import { useState, useEffect } from "react";
 import BookingForm from "./BookingForm";
 
 const slides = [
-  { url: "/cars/innova.jpg", title: "Toyota Innova for Dehradun" },
+  { url: "/cars/innova-crysta.png", title: "Toyota Innova Crysta for Dehradun" },
   { url: "/cars/traveller.jpg", title: "Luxury Tempo Traveller for Group Tours" },
-  { url: "/cars/ertiga.jpg", title: "Maruti Ertiga for Family Travel" },
+  { url: "/cars/ertiga-tour-m.png", title: "Maruti Suzuki Ertiga Tour M for Family Travel" },
+  { url: "/cars/toyota-fortuner.png", title: "Toyota Fortuner for Premium Outstation Trips" },
   { url: "/cars/dzire.jpg", title: "Comfortable Sedan for Hills & Airport" },
 ];
 
@@ -51,11 +52,11 @@ export default function HeroSlideshow() {
             DEHRADUN • MUSSOORIE • RISHIKESH • UTTARAKHAND
           </div>
           <h1 className="font-display font-black text-[34px] sm:text-[52px] lg:text-[60px] leading-[1.0] sm:leading-[0.95] tracking-tight">
-            SIYARAM<br />
-            <span className="text-[#F5B800] text-[28px] sm:text-[44px] lg:text-[50px] block font-extrabold tracking-normal mt-1">TRAVELS</span>
+            UK07<br />
+            <span className="text-[#F5B800] text-[28px] sm:text-[44px] lg:text-[50px] block font-extrabold tracking-normal mt-1">TAXI SERVICE</span>
           </h1>
           <p className="mt-4 text-white/90 text-base sm:text-lg max-w-xl leading-relaxed font-medium">
-            Discover <span className="text-[#F5B800] font-bold">Uttarakhand</span> with Siyaram Travels, based in Dehradun
+            Discover <span className="text-[#F5B800] font-bold">Uttarakhand</span> with UK07 Taxi Service, based in Dehradun
           </p>
           <p className="mt-2 text-white/70 text-sm max-w-xl">
             Explore Dehradun, Mussoorie, Rishikesh, Haridwar, Nainital, Jim Corbett and Auli in comfortable vehicles.
@@ -64,8 +65,8 @@ export default function HeroSlideshow() {
             <a href="#book" className="bg-[#F5B800] text-black font-bold px-6 py-3.5 rounded-full text-sm hover:bg-[#E6AC00] transition shadow-gold text-center sm:text-left flex-1 sm:flex-none justify-center flex">
               PLAN YOUR TRIP →
             </a>
-            <a href="tel:+916399012525" className="bg-white text-black font-bold px-6 py-3.5 rounded-full text-sm hover:bg-zinc-100 transition text-center flex-1 sm:flex-none">
-              CALL +91 63990 12525
+            <a href="tel:+919758156365" className="bg-white text-black font-bold px-6 py-3.5 rounded-full text-sm hover:bg-zinc-100 transition text-center flex-1 sm:flex-none">
+              CALL +91 97581 56365
             </a>
           </div>
           <div className="mt-8 hidden lg:grid grid-cols-4 gap-3 max-w-xl">
