@@ -118,7 +118,7 @@ export default function BookingForm({ variant = "hero", title }: Props) {
       `Additional details: ${form.notes.trim() || "None"}`,
     ].join("\n");
 
-    const whatsappUrl = `https://wa.me/919758156365?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/917895017170?text=${encodeURIComponent(message)}`;
     window.location.assign(whatsappUrl);
   };
 
@@ -335,13 +335,13 @@ export default function BookingForm({ variant = "hero", title }: Props) {
 
       <div className="mt-2.5 grid grid-cols-2 gap-2">
         <a
-          href="tel:+919758156365"
+          href="tel:+917895017170"
           className="text-center bg-zinc-900 text-white py-3 rounded-full text-xs font-bold hover:bg-black transition min-h-[44px] flex items-center justify-center"
         >
-          CALL +91 97581 56365
+          CALL +91 78950 17170
         </a>
         <a
-          href="https://wa.me/919758156365?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
+          href="https://wa.me/917895017170?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
           target="_blank"
           className="text-center bg-[#25D366] text-white py-3 rounded-full text-xs font-bold hover:bg-[#20b858] transition min-h-[44px] flex items-center justify-center gap-1"
         >

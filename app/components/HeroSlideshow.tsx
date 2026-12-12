@@ -67,8 +67,8 @@ export default function HeroSlideshow() {
             <a href="#book" className="bg-[#F5B800] text-black font-bold px-6 py-3.5 rounded-full text-sm hover:bg-[#E6AC00] transition shadow-gold text-center sm:text-left flex-1 sm:flex-none justify-center flex">
               PLAN YOUR TRIP →
             </a>
-            <a href="tel:+919758156365" className="bg-white text-black font-bold px-6 py-3.5 rounded-full text-sm hover:bg-zinc-100 transition text-center flex-1 sm:flex-none">
-              CALL +91 97581 56365
+            <a href="tel:+917895017170" className="bg-white text-black font-bold px-6 py-3.5 rounded-full text-sm hover:bg-zinc-100 transition text-center flex-1 sm:flex-none">
+              CALL +91 78950 17170
             </a>
           </div>
           <div className="mt-8 hidden lg:grid grid-cols-4 gap-3 max-w-xl">

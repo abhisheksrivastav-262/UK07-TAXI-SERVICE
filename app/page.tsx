@@ -16,7 +16,7 @@ export default function Home() {
             ["Cab & Tour Booking", "One-stop trip planning"],
             ["Tour Vehicles", "Innova Crysta, Fortuner, Scorpio, Ertiga Tour M, Dzire & Traveller"],
             ["Uttarakhand Sightseeing", "Dehradun, Mussoorie, Rishikesh & more"],
-            ["Call or WhatsApp", "+91 97581 56365"],
+            ["Call or WhatsApp", "+91 78950 17170"],
           ].map(([t, d]) => (
             <div key={t} className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-full bg-black text-[#F5B800] flex items-center justify-center text-sm font-bold shrink-0">
@@ -46,10 +46,10 @@ export default function Home() {
               <div className="text-xs sm:text-sm font-semibold mt-0.5">Cab &amp; Tour Support</div>
               <div className="text-[11px] text-white/70 mt-1">Dehradun, Uttarakhand</div>
               <a
-                href="tel:+919758156365"
+                href="tel:+917895017170"
                 className="mt-3 inline-flex bg-[#F5B800] text-black text-xs font-extrabold px-4 py-2.5 rounded-full shadow hover:bg-[#e0a800] transition min-h-[38px] items-center"
               >
-                Call +91 97581 56365
+                Call +91 78950 17170
               </a>
             </div>
           </div>
@@ -93,10 +93,10 @@ export default function Home() {
                 Book a Trip →
               </Link>
               <a
-                href="tel:+919758156365"
+                href="tel:+917895017170"
                 className="inline-flex border border-zinc-300 text-zinc-800 px-6 py-3.5 rounded-full font-bold text-sm hover:bg-zinc-50 transition min-h-[44px] items-center"
               >
-                Call +91 97581 56365
+                Call +91 78950 17170
               </a>
             </div>
           </div>
@@ -448,7 +448,7 @@ export default function Home() {
                   Plan Your Trip →
                 </Link>
                 <a
-                  href="https://wa.me/919758156365?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
+                  href="https://wa.me/917895017170?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
                   target="_blank"
                   className="bg-white text-black px-7 py-3.5 rounded-full font-bold text-sm hover:bg-zinc-100 transition text-center min-h-[44px] flex items-center justify-center gap-1.5"
                 >
@@ -478,10 +478,10 @@ export default function Home() {
               BOOK YOUR TRIP →
             </Link>
             <a
-              href="tel:+919758156365"
+              href="tel:+917895017170"
               className="bg-white text-black px-8 py-4 rounded-full font-bold text-sm min-h-[48px] flex items-center justify-center hover:bg-zinc-100 transition shadow"
             >
-              CALL +91 97581 56365
+              CALL +91 78950 17170
             </a>
           </div>
         </div>

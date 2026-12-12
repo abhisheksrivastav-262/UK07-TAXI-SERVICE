@@ -2,7 +2,7 @@ import BookingForm from "../components/BookingForm";
 
 export const metadata = {
   title: "Local Sightseeing & Taxi | UK07 Taxi Service",
-  description: "Local taxi, sightseeing and hourly cab rentals in Dehradun, Mussoorie, Uttarakhand and Dehradun. Call +91 97581 56365.",
+  description: "Local taxi, sightseeing and hourly cab rentals in Dehradun, Mussoorie, Uttarakhand and Dehradun. Call +91 78950 17170.",
 };
 
 export default function LocalTaxi() {
@@ -20,7 +20,7 @@ export default function LocalTaxi() {
             EXPLORE DEHRADUN, MUSSOORIE <br /><span className="text-[#F5B800]">&amp; UTTARAKHAND WITH EASE</span>
           </h1>
           <p className="text-white/80 mt-3 max-w-xl text-xs sm:text-sm leading-relaxed">
-            Local taxi and hourly rental service for city travel, marketplace hopping, attraction transfers, local attractions and point-to-point sightseeing. Call +91 97581 56365.
+            Local taxi and hourly rental service for city travel, marketplace hopping, attraction transfers, local attractions and point-to-point sightseeing. Call +91 78950 17170.
           </p>
         </div>
       </section>
@@ -51,7 +51,7 @@ export default function LocalTaxi() {
                 <li>• Experienced mountain drivers who know every local viewpoint and shortcut</li>
                 <li>• Transparent fixed and per-km pricing with no hidden bargaining</li>
                 <li>• Clean, sanitized vehicles with fresh air &amp; mountain-ready brakes</li>
-                <li>• Direct assistance via phone / WhatsApp at +91 97581 56365</li>
+                <li>• Direct assistance via phone / WhatsApp at +91 78950 17170</li>
               </ul>
             </div>
           </div>

@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Cab, Wedding & Sightseeing Services | UK07 Taxi Service",
-  description: "Cab rental, wedding transport, sightseeing, airport transfers and Uttarakhand tours from Dehradun. Call +91 97581 56365.",
+  description: "Cab rental, wedding transport, sightseeing, airport transfers and Uttarakhand tours from Dehradun. Call +91 78950 17170.",
 };
 
 const services = [
@@ -72,7 +72,7 @@ export default function Services() {
             <span className="text-[#F5B800]">in Uttarakhand from Dehradun</span>
           </h1>
           <p className="text-white/80 mt-3 text-xs sm:text-sm max-w-xl">
-            From local sightseeing to outstation journeys, travel comfortably with our vehicle fleet. Call or WhatsApp to plan your route. Call +91 97581 56365.
+            From local sightseeing to outstation journeys, travel comfortably with our vehicle fleet. Call or WhatsApp to plan your route. Call +91 78950 17170.
           </p>
         </div>
       </section>
@@ -121,8 +121,8 @@ export default function Services() {
               <Link href="/book" className="bg-black text-white px-7 py-3 rounded-full font-bold text-sm min-h-[44px] flex items-center justify-center">
                 Send Custom Enquiry
               </Link>
-              <a href="tel:+919758156365" className="bg-[#F5B800] text-black px-7 py-3 rounded-full font-bold text-sm min-h-[44px] flex items-center justify-center">
-                Call Desk: +91 97581 56365
+              <a href="tel:+917895017170" className="bg-[#F5B800] text-black px-7 py-3 rounded-full font-bold text-sm min-h-[44px] flex items-center justify-center">
+                Call Desk: +91 78950 17170
               </a>
             </div>
           </div>

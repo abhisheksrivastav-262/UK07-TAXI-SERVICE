@@ -108,7 +108,7 @@ export default function Fleet() {
               <h2 className="font-display text-xl sm:text-3xl font-bold text-zinc-900">Vehicle Specifications</h2>
               <p className="text-xs sm:text-sm text-zinc-500 mt-1">Selected premium models suitable for Uttarakhand mountain roads and forest safaris.</p>
             </div>
-            <a href="tel:+919758156365" className="text-xs sm:text-sm font-bold text-black underline">Need guidance? Call +91 97581 56365</a>
+            <a href="tel:+917895017170" className="text-xs sm:text-sm font-bold text-black underline">Need guidance? Call +91 78950 17170</a>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">

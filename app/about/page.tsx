@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "About Us | UK07 Taxi Service",
-  description: "UK07 Taxi Service is based in Dehradun, Uttarakhand. Call or WhatsApp +91 97581 56365 for sightseeing and outstation travel.",
+  description: "UK07 Taxi Service is based in Dehradun, Uttarakhand. Call or WhatsApp +91 78950 17170 for sightseeing and outstation travel.",
 };
 
 export default function About() {
@@ -53,7 +53,7 @@ export default function About() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#F5B800] font-bold">✔</span>
-                <span><strong>24/7 Personal Assistance:</strong> Always available on phone / WhatsApp at <strong>+91 97581 56365</strong> throughout your trip.</span>
+                <span><strong>24/7 Personal Assistance:</strong> Always available on phone / WhatsApp at <strong>+91 78950 17170</strong> throughout your trip.</span>
               </li>
             </ul>
           </div>
@@ -82,9 +82,9 @@ export default function About() {
               <div className="mt-4 pt-4 border-t border-zinc-800 flex items-center justify-between">
                 <div>
                   <div className="text-[11px] text-zinc-400">Call our travel desk</div>
-                  <div className="text-base font-bold text-[#F5B800]">+91 97581 56365</div>
+                  <div className="text-base font-bold text-[#F5B800]">+91 78950 17170</div>
                 </div>
-                <a href="tel:+919758156365" className="bg-[#F5B800] text-black text-xs font-bold px-4 py-2 rounded-full">
+                <a href="tel:+917895017170" className="bg-[#F5B800] text-black text-xs font-bold px-4 py-2 rounded-full">
                   Call Now
                 </a>
               </div>

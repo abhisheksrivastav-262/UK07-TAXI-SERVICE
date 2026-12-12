@@ -4,7 +4,7 @@ import { featuredDestinations } from "../data/destinations";
 
 export const metadata = {
   title: "Uttarakhand Outstation & Tour Cabs | UK07 Taxi Service",
-  description: "Outstation cabs and holiday tour packages across Dehradun, Mussoorie, Rishikesh, Haridwar, Nainital, Jim Corbett, Tehri Lake and Auli. Call +91 97581 56365.",
+  description: "Outstation cabs and holiday tour packages across Dehradun, Mussoorie, Rishikesh, Haridwar, Nainital, Jim Corbett, Tehri Lake and Auli. Call +91 78950 17170.",
 };
 
 export default function Outstation() {
@@ -44,7 +44,7 @@ export default function Outstation() {
           </div>
 
           <h2 className="font-display text-2xl font-bold mt-12 text-zinc-900">Popular Holiday Destinations</h2>
-          <p className="text-xs text-zinc-400 mt-1">Book a cab for local sightseeing or an outstation tour. Call +91 97581 56365.</p>
+          <p className="text-xs text-zinc-400 mt-1">Book a cab for local sightseeing or an outstation tour. Call +91 78950 17170.</p>
 
           <div className="mt-6">
             <DestinationGallery places={featuredDestinations} compact />
@@ -62,8 +62,8 @@ export default function Outstation() {
               <Link href="/book" className="bg-[#F5B800] text-black px-6 py-3.5 rounded-full font-bold text-sm text-center">
                 Book Outstation Tour
               </Link>
-              <a href="tel:+919758156365" className="border border-white/20 text-white px-6 py-3.5 rounded-full font-bold text-sm text-center hover:bg-white hover:text-black transition">
-                Call +91 97581 56365
+              <a href="tel:+917895017170" className="border border-white/20 text-white px-6 py-3.5 rounded-full font-bold text-sm text-center hover:bg-white hover:text-black transition">
+                Call +91 78950 17170
               </a>
             </div>
           </div>

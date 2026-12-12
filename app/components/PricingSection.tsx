@@ -222,10 +222,10 @@ export default function PricingSection({ compact = false }: { compact?: boolean 
             <span className="font-bold">Service Regions:</span> Dehradun • Mussoorie • Rishikesh • Haridwar • Nainital (Rishikesh, Jim Corbett National Park, Rajaji National Park) • Dehradun • Jolly Grant Airport • Dehradun Railway Station.
           </div>
           <a
-            href="tel:+919758156365"
+            href="tel:+917895017170"
             className="shrink-0 text-center bg-zinc-900 hover:bg-black text-white px-6 py-3 rounded-full font-bold text-xs whitespace-nowrap min-h-[42px] flex items-center justify-center gap-1.5"
           >
-            <span>☎</span> Call Desk +91 97581 56365
+            <span>☎</span> Call Desk +91 78950 17170
           </a>
         </div>
       </div>

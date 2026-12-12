@@ -2,7 +2,7 @@ import BookingForm from "../components/BookingForm";
 
 export const metadata = {
   title: "Jolly Grant Airport & Dehradun Railway Station Transfer | UK07 Taxi Service",
-  description: "Reliable airport and railway station pickup/drop for Jolly Grant Airport (DED) & Dehradun Railway Station to Dehradun, Mussoorie and Uttarakhand. Call +91 97581 56365.",
+  description: "Reliable airport and railway station pickup/drop for Jolly Grant Airport (DED) & Dehradun Railway Station to Dehradun, Mussoorie and Uttarakhand. Call +91 78950 17170.",
 };
 
 export default function Airport() {
@@ -68,7 +68,7 @@ export default function Airport() {
           </div>
           <div>
             <BookingForm variant="card" title="Book Jolly Grant / Dehradun Railway Station Transfer" />
-            <p className="text-xs text-zinc-400 mt-3 text-center">Share your flight/train number for coordinated pickup. Call +91 97581 56365.</p>
+            <p className="text-xs text-zinc-400 mt-3 text-center">Share your flight/train number for coordinated pickup. Call +91 78950 17170.</p>
           </div>
         </div>
       </section>

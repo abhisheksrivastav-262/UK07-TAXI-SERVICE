@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s | UK07 Taxi Service",
   },
   description:
-    "UK07 Taxi Service, ISBT Haridwar Bypass Road, Namdev Punjabi Colony, Dehradun. WhatsApp +91 97581 56365 for Dehradun, Delhi, Haridwar, Rishikesh, Mussoorie and Chandigarh routes.",
+    "UK07 Taxi Service, ISBT Haridwar Bypass Road, Namdev Punjabi Colony, Dehradun. WhatsApp +91 78950 17170 for Dehradun, Delhi, Haridwar, Rishikesh, Mussoorie and Chandigarh routes.",
   keywords: [
     "UK07 Taxi Service",
     "Dehradun Taxi Service",
@@ -81,7 +81,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "TravelAgency",
               name: "UK07 Taxi Service",
-              telephone: "+919758156365",
+              telephone: "+917895017170",
               address: {
                 "@type": "PostalAddress",
                 streetAddress: "ISBT Haridwar Bypass Road, Namdev Punjabi Colony, near Ashok Leyland Service Centre",

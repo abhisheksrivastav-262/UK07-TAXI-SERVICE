@@ -63,11 +63,11 @@ export default function Navbar() {
         {/* Right Actions */}
         <div className="flex items-center gap-2 sm:gap-3">
           <a
-            href="tel:+919758156365"
+            href="tel:+917895017170"
             className="hidden sm:inline-flex items-center gap-2 text-sm font-semibold px-4 py-2.5 rounded-full border border-white/30 text-white hover:bg-white/10 transition"
           >
             <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
-            +91 97581 56365
+            +91 78950 17170
           </a>
           {/* Mobile toggle */}
           <button
@@ -95,7 +95,7 @@ export default function Navbar() {
             </Link>
           ))}
           <Link href="/book" onClick={() => setOpen(false)} className="col-span-2 mt-2 bg-black text-white px-4 py-3 rounded-xl text-sm font-bold text-center">BOOK A CAB OR TOUR →</Link>
-          <a href="tel:+919758156365" className="col-span-2 bg-[#F5B800] text-black px-4 py-3 rounded-xl text-sm font-bold text-center">CALL +91 97581 56365</a>
+          <a href="tel:+917895017170" className="col-span-2 bg-[#F5B800] text-black px-4 py-3 rounded-xl text-sm font-bold text-center">CALL +91 78950 17170</a>
         </nav>
       </div>
     </header>

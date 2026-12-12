@@ -14,7 +14,7 @@ export default function Footer() {
           </div>
           <div className="flex gap-3 w-full lg:w-auto">
             <Link href="/book" className="flex-1 lg:flex-none bg-[#F5B800] text-black font-bold px-8 py-4 rounded-full text-center hover:bg-[#E6AC00] transition">Book Now</Link>
-            <a href="tel:+919758156365" className="flex-1 lg:flex-none border border-white/20 text-white font-bold px-8 py-4 rounded-full text-center hover:bg-white hover:text-black transition">Call +91 97581 56365</a>
+            <a href="tel:+917895017170" className="flex-1 lg:flex-none border border-white/20 text-white font-bold px-8 py-4 rounded-full text-center hover:bg-white hover:text-black transition">Call +91 78950 17170</a>
           </div>
         </div>
       </div>
@@ -38,8 +38,8 @@ export default function Footer() {
               Dehradun based travel service for sightseeing and outstation journeys across Uttarakhand.
             </p>
             <div className="mt-6 flex gap-3">
-              <a href="tel:+919758156365" className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-[#F5B800] hover:text-black transition text-sm">☎</a>
-              <a href="https://wa.me/919758156365?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip" target="_blank" className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition text-sm">✆</a>
+              <a href="tel:+917895017170" className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-[#F5B800] hover:text-black transition text-sm">☎</a>
+              <a href="https://wa.me/917895017170?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip" target="_blank" className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition text-sm">✆</a>
             </div>
           </div>
 
@@ -71,7 +71,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-bold text-sm tracking-wide mb-4">Contact Us</h4>
             <div className="space-y-3 text-sm">
-              <a href="tel:+919758156365" className="block text-white font-bold text-xl hover:text-[#F5B800] transition">+91 97581 56365</a>
+              <a href="tel:+917895017170" className="block text-white font-bold text-xl hover:text-[#F5B800] transition">+91 78950 17170</a>
               <p className="text-zinc-400 leading-relaxed text-[13px]">
                 UK07 Taxi Service<br />
                 Dehradun • Mussoorie • Rishikesh • Haridwar • Nainital<br />

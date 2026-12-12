@@ -16,7 +16,7 @@ export default function Contact() {
             <span className="text-[#F5B800]">WITH UK07 TAXI SERVICE</span>
           </h1>
           <p className="text-white/70 mt-3 text-xs sm:text-sm max-w-xl mx-auto">
-            Based in Dehradun, Uttarakhand. Enquire on WhatsApp at +91 97581 56365 for trips between Dehradun, Delhi, Haridwar, Rishikesh, Mussoorie and Chandigarh.
+            Based in Dehradun, Uttarakhand. Enquire on WhatsApp at +91 78950 17170 for trips between Dehradun, Delhi, Haridwar, Rishikesh, Mussoorie and Chandigarh.
           </p>
         </div>
       </section>
@@ -26,16 +26,16 @@ export default function Contact() {
           <div className="lg:col-span-2 space-y-4">
             <div className="bg-white rounded-2xl p-6 border border-zinc-100 shadow-sm">
               <div className="text-xs font-bold tracking-wide text-zinc-400 uppercase">Call or WhatsApp Us</div>
-              <a href="tel:+919758156365" className="text-2xl sm:text-3xl font-black mt-1 block text-zinc-900 hover:text-[#F5B800] transition">
-                +91 97581 56365
+              <a href="tel:+917895017170" className="text-2xl sm:text-3xl font-black mt-1 block text-zinc-900 hover:text-[#F5B800] transition">
+                +91 78950 17170
               </a>
               <p className="text-xs text-zinc-500 mt-1">Tap to call for instant cab booking, sightseeing and tour details</p>
               <div className="mt-4 flex gap-2">
-                <a href="tel:+919758156365" className="flex-1 bg-black text-white text-center py-3 rounded-full font-bold text-xs sm:text-sm min-h-[44px] flex items-center justify-center">
+                <a href="tel:+917895017170" className="flex-1 bg-black text-white text-center py-3 rounded-full font-bold text-xs sm:text-sm min-h-[44px] flex items-center justify-center">
                   Call Now
                 </a>
                 <a
-                  href="https://wa.me/919758156365?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip."
+                  href="https://wa.me/917895017170?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip."
                   target="_blank"
                   className="flex-1 bg-[#25D366] text-white text-center py-3 rounded-full font-bold text-xs sm:text-sm min-h-[44px] flex items-center justify-center gap-1"
                 >
@@ -49,7 +49,7 @@ export default function Contact() {
               <p className="font-bold text-zinc-900 mt-1">UK07 Taxi Service</p>
               <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed mt-1">
                 Address: ISBT Haridwar Bypass Road, Namdev Punjabi Colony, near Ashok Leyland Service Centre, Dehradun, Uttarakhand<br />
-                Contact: +91 97581 56365<br />
+                Contact: +91 78950 17170<br />
                 Routes: Dehradun ↔ Delhi • Haridwar ↔ Delhi • Rishikesh ↔ Delhi • Mussoorie ↔ Delhi • Dehradun ↔ Chandigarh<br />
                 Sightseeing areas: Dehradun • Mussoorie • Rishikesh • Haridwar • Nainital • Jim Corbett • Auli<br />
                 Uttarakhand, India
@@ -61,8 +61,8 @@ export default function Contact() {
               <p className="text-xs text-white/80 mt-1 leading-relaxed">
                 Ask us about local sightseeing, airport pickups, outstation trips and vehicle availability across Uttarakhand.
               </p>
-              <a href="tel:+919758156365" className="mt-4 inline-flex bg-[#F5B800] text-black px-6 py-2.5 rounded-full font-bold text-xs min-h-[38px] items-center">
-                Call +91 97581 56365 →
+              <a href="tel:+917895017170" className="mt-4 inline-flex bg-[#F5B800] text-black px-6 py-2.5 rounded-full font-bold text-xs min-h-[38px] items-center">
+                Call +91 78950 17170 →
               </a>
             </div>
           </div>
@@ -71,7 +71,7 @@ export default function Contact() {
             {!sent ? (
               <>
                 <h3 className="font-display text-xl sm:text-2xl font-bold text-zinc-900">Send an Enquiry</h3>
-              <p className="text-xs text-zinc-500 mt-1">Fill in your trip details and continue to WhatsApp to send your enquiry to +91 97581 56365.</p>
+              <p className="text-xs text-zinc-500 mt-1">Fill in your trip details and continue to WhatsApp to send your enquiry to +91 78950 17170.</p>
                 <form
                   onSubmit={(e) => {
                     e.preventDefault();
@@ -80,7 +80,7 @@ export default function Contact() {
                       .map(([label, value]) => `${label}: ${String(value).trim() || "Not provided"}`)
                       .join("\n");
                     const message = `Namaste UK07 Taxi Service!\nNew cab and Uttarakhand tour enquiry:\n${details}`;
-                    window.location.assign(`https://wa.me/919758156365?text=${encodeURIComponent(message)}`);
+                    window.location.assign(`https://wa.me/917895017170?text=${encodeURIComponent(message)}`);
                     setSent(true);
                   }}
                   className="mt-6 grid gap-4"
@@ -140,7 +140,7 @@ export default function Contact() {
                 <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl mx-auto">✓</div>
                 <h3 className="font-bold text-xl mt-4">Thank you!</h3>
                 <p className="text-sm text-zinc-500 mt-2">Your enquiry has been received. Our team will contact you promptly.</p>
-                <p className="text-sm mt-3">Urgent? Call our desk directly at <a href="tel:+919758156365" className="font-bold underline text-black">+91 97581 56365</a></p>
+                <p className="text-sm mt-3">Urgent? Call our desk directly at <a href="tel:+917895017170" className="font-bold underline text-black">+91 78950 17170</a></p>
               </div>
             )}
           </div>

@@ -2,7 +2,7 @@ import BookingForm from "../components/BookingForm";
 
 export const metadata = {
   title: "Book a Cab or Tour | UK07 Taxi Service",
-  description: "Book cabs and sightseeing tours in Dehradun, Mussoorie, Rishikesh, Haridwar, Nainital and across Uttarakhand. Call +91 97581 56365.",
+  description: "Book cabs and sightseeing tours in Dehradun, Mussoorie, Rishikesh, Haridwar, Nainital and across Uttarakhand. Call +91 78950 17170.",
 };
 
 export default function BookPage() {
@@ -18,7 +18,7 @@ export default function BookPage() {
             <span className="text-[#F5B800]">UTTARAKHAND • DEHRADUN • UTTARAKHAND</span>
           </h1>
           <p className="text-white/70 mt-3 text-xs sm:text-sm max-w-2xl mx-auto">
-            Fill the form below or contact us directly on call / WhatsApp for instant confirmation. 24/7 travel desk: <a href="tel:+919758156365" className="text-[#F5B800] font-bold underline">+91 97581 56365</a>.
+            Fill the form below or contact us directly on call / WhatsApp for instant confirmation. 24/7 travel desk: <a href="tel:+917895017170" className="text-[#F5B800] font-bold underline">+91 78950 17170</a>.
           </p>
         </div>
       </section>
@@ -31,13 +31,13 @@ export default function BookPage() {
             <p className="text-sm font-semibold text-zinc-900">Need immediate booking assistance?</p>
             <div className="mt-3 flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="tel:+919758156365"
+                href="tel:+917895017170"
                 className="bg-black text-white px-6 py-3 rounded-full font-bold text-sm min-h-[44px] flex items-center justify-center"
               >
-                CALL +91 97581 56365
+                CALL +91 78950 17170
               </a>
               <a
-                href="https://wa.me/919758156365?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
+                href="https://wa.me/917895017170?text=Namaste%20UK07%20Travels%2C%20I%20would%20like%20to%20plan%20a%20Uttarakhand%20trip"
                 target="_blank"
                 className="bg-[#25D366] text-white px-6 py-3 rounded-full font-bold text-sm min-h-[44px] flex items-center justify-center gap-1.5"
               >
